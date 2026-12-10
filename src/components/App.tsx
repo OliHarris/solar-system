@@ -48,56 +48,56 @@ const App = () => {
       id: "mercury",
       link: "Mercury_(planet)",
       title:
-        "Mercury&#013;Size = 0.38 Earth Diameters&#013;Distance from Sun = 0.39 Astronomical Units",
+        "Mercury\nSize = 0.38 Earth Diameters\nDistance from Sun = 0.39 Astronomical Units",
       moons: 0,
     },
     {
       id: "venus",
       link: "Venus",
       title:
-        "Venus&#013;Size = 0.95 Earth Diameters&#013;Distance from Sun = 0.723 Astronomical Units",
+        "Venus\nSize = 0.95 Earth Diameters\nDistance from Sun = 0.723 Astronomical Units",
       moons: 0,
     },
     {
       id: "earth",
       link: "Earth",
       title:
-        "Earth&#013;Size = 1 Earth Diameter&#013;Distance from Sun = 1 Astronomical Unit",
+        "Earth\nSize = 1 Earth Diameter\nDistance from Sun = 1 Astronomical Unit",
       moons: 1,
     },
     {
       id: "mars",
       link: "Mars",
       title:
-        "Mars&#013;Size = 0.53 Earth Diameters&#013;Distance from Sun = 1.524 Astronomical Units",
+        "Mars\nSize = 0.53 Earth Diameters\nDistance from Sun = 1.524 Astronomical Units",
       moons: 2,
     },
     {
       id: "jupiter",
       link: "Jupiter",
       title:
-        "Jupiter&#013;Size = 11.19 Earth Diameters&#013;Distance from Sun = 5.203 Astronomical Units",
+        "Jupiter\nSize = 11.19 Earth Diameters\nDistance from Sun = 5.203 Astronomical Units",
       moons: 0,
     },
     {
       id: "saturn",
       link: "Saturn",
       title:
-        "Saturn&#013;Size = 9.40 Earth Diameters&#013;Distance from Sun = 9.539 Astronomical Units",
+        "Saturn\nSize = 9.40 Earth Diameters\nDistance from Sun = 9.539 Astronomical Units",
       moons: 0,
     },
     {
       id: "uranus",
       link: "Uranus",
       title:
-        "Uranus&#013;Size = 4.04 Earth Diameters&#013;Distance from Sun = 19.18 Astronomical Units",
+        "Uranus\nSize = 4.04 Earth Diameters\nDistance from Sun = 19.18 Astronomical Units",
       moons: 0,
     },
     {
       id: "neptune",
       link: "Neptune",
       title:
-        "Neptune&#013;Size = 3.88 Earth Diameters&#013;Distance from Sun = 30.06 Astronomical Units",
+        "Neptune\nSize = 3.88 Earth Diameters\nDistance from Sun = 30.06 Astronomical Units",
       moons: 0,
     },
   ];
